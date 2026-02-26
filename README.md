@@ -2,7 +2,7 @@
 Software for computational plasma modelling and visualization in and around the grid of an inertial electrostatic containment device.
 
 ### Current:
-* `MeshVisual.h` Reads glTF embedded files into mathplot and displays can also plot normals to the mesh. See [screenshots]{https://github.com/MJ6Z/plasmasim/screenshots}
+* `MeshVisual.h` Reads glTF embedded files into mathplot and displays can also plot normals to the mesh. See [screenshots]{https://github.com/MJ6Z/plasmasim/tree/main/screenshots}
 * command line arguments used to add normals to the visualization.
 
 ### Development plan:
